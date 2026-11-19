@@ -1,0 +1,12 @@
+{
+  "name": "wechat-layout-toolkit",
+  "description": "公众号排版优化 Skill 合集：不改原文一字，只做结构重排与视觉节奏",
+  "plugins": {
+    "wechat-layout-tuner": {
+      "name": "wechat-layout-tuner",
+      "description": "不改原文、只重排结构与配色建议的公众号排版优化 Skill",
+      "source": ".",
+      "version": "1.0.0"
+    }
+  }
+}
