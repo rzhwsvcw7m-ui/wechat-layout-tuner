@@ -1,6 +1,10 @@
 ---
 name: wechat-layout-tuner
+display_name: 公众号排版优化助手
+display_name_en: WeChat Layout Tuner
 description: 公众号/小红书文章排版优化工具。输入原文，自动诊断结构、匹配配色方案、套用「引入—论证—反例—结论」骨架，输出带视觉标记的排版全文。支持风格选择、金句提取、多平台适配。
+description_zh: 公众号/小红书文章排版优化工具。输入原文，自动诊断结构、匹配配色方案、套用「引入—论证—反例—结论」骨架，输出带视觉标记的排版全文。支持风格选择、金句提取、数据突出、互动引导、运营建议、多平台适配。
+description_en: A layout optimization tool for WeChat Official Account and Xiaohongshu articles. Paste your draft and it auto-diagnoses structure, matches color schemes, applies a Hook-Argument-Counterexample-Conclusion skeleton, and outputs a visually marked final version. Supports style picker, key sentence extraction, data highlighting, CTA templates, operation suggestions and multi-platform adaptation.
 version: 1.2.0
 license: MIT
 metadata:
